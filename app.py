@@ -59,7 +59,7 @@ if "proc" not in st.session_state or st.session_state.proc.poll() is not None:
     st.session_state.proc = engine()
 
 c1, c2, c3 = st.columns(3)
-ef = c1.slider("ef (search effort)", 64, 1024, 256, 64)
+ef = c1.slider("ef (search effort) — crank to 5120 to chase 0.95+", 64, 5120, 256, 64)
 k = c2.slider("k (neighbors)", 1, 20, 10)
 seed = c3.number_input("query seed", value=42, step=1)
 
