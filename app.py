@@ -115,6 +115,10 @@ if st.button("⚡ Run 100-query burst"):
         st.warning(f"{ex}")
 
 st.divider()
-st.caption("No other engine on the public ANN boards exposes a per-query deterministic "
-           "certificate. · Source: github.com/Alfredai2025/yellow_phoenix · "
-           "Built from public data (glove-200, VIBE's exact file md5-verified).")
+st.caption("Speed basis: shared free-tier hosting, 200k-vector playground corpus — demo figures, not "
+           "benchmark numbers. The engine's measured performance (hardware basis labeled, champion recipe) "
+           "is in the papers: [24963274](https://doi.org/10.5281/zenodo.24963274) / "
+           "[24963283](https://doi.org/10.5281/zenodo.24963283). · "
+           "No other engine on the public ANN boards exposes a per-query deterministic certificate. · "
+           "Source: github.com/Alfredai2025/yellow_phoenix · Built from public data "
+           "(glove-200, VIBE's exact file md5-verified).")
